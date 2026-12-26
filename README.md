@@ -1,5 +1,5 @@
 
-# Hi, I'm Yenii ☾
+![Yenii — Midnight Sky](./yenii-navy-stars.gif)
 
 **Applied Statistics Student · Business & Data Enthusiast**
 
