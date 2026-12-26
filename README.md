@@ -1,5 +1,4 @@
-
-![Yenii — Midnight Sky](./yenii-navy-stars.gif)
+![Yenii — Golden Moon](./yenii-golden-moon.gif)
 
 **Applied Statistics Student · Business & Data Enthusiast**
 
